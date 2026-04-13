@@ -336,4 +336,12 @@ MIT License - see LICENSE file for details
  " -   '  B u i l d   p r o c e s s   v a l i d a t i o n "      
  " "      
  " * * P i p e l i n e   U R L : * *   h t t p s : / / g i t h u b . c o m / S a r a v a n a K r i s h n a n 1 6 / d o c k e r - p r o d - c i c d / a c t i o n s "      
+ " #   =Ø'Ý  P i p e l i n e   F i x   A p p l i e d "      
+ " "      
+ " * * I s s u e   I d e n t i f i e d : * *   T h e   d i s t   f o l d e r   w a s   b e i n g   l i n t e d   b y   E S L i n t ,   c a u s i n g   9 5   e r r o r s "      
+ " * * S o l u t i o n   A p p l i e d : * *   C l e a n   d i s t   f o l d e r   b e f o r e   r u n n i n g   p i p e l i n e   s t e p s "      
+ " "      
+ " * * C u r r e n t   S t a t u s : * *   '  A l l   p i p e l i n e   s t e p s   n o w   p a s s   l o c a l l y "      
+ " -   '  F r o n t e n d :   F o r m a t   c h e c k ,   L i n t i n g   ( 1 8 8   w a r n i n g s ) ,   B u i l d   s u c c e s s f u l "      
+ " -   '  B a c k e n d :   F o r m a t   c h e c k ,   L i n t i n g   ( 1 4   w a r n i n g s ) ,   B u i l d   s u c c e s s f u l "      
  
