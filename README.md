@@ -324,4 +324,6 @@ MIT License - see LICENSE file for details
 **Repository**: https://github.com/SaravanaKrishnan16/Docker-Judge.git
 " #   P i p e l i n e   s u c c e s s f u l l y   d e p l o y e d   t o   G i t H u b ! "      
  " #   '  P i p e l i n e   F i x   A p p l i e d   -   $ ( d a t e ) "      
+ " #   <Ø‰ß  P i p e l i n e   T e s t   -   $ ( d a t e ) "      
+ " P i p e l i n e   s t a t u s :   T e s t i n g   a u t o m a t e d   C I / C D   w o r k f l o w "      
  
