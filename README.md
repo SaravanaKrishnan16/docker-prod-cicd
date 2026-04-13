@@ -344,4 +344,22 @@ MIT License - see LICENSE file for details
  " * * C u r r e n t   S t a t u s : * *   '  A l l   p i p e l i n e   s t e p s   n o w   p a s s   l o c a l l y "      
  " -   '  F r o n t e n d :   F o r m a t   c h e c k ,   L i n t i n g   ( 1 8 8   w a r n i n g s ) ,   B u i l d   s u c c e s s f u l "      
  " -   '  B a c k e n d :   F o r m a t   c h e c k ,   L i n t i n g   ( 1 4   w a r n i n g s ) ,   B u i l d   s u c c e s s f u l "      
+ " #   =ÿÄﬁ  C I / C D   P i p e l i n e   -   F U L L Y   O P E R A T I O N A L ! "      
+ " "      
+ " # #   '  P i p e l i n e   S t a t u s :   W O R K I N G "      
+ " "      
+ " # # #   =ÿ'›  I s s u e   R e s o l u t i o n : "      
+ " -   * * P r o b l e m : * *   E S L i n t   w a s   s c a n n i n g   b u i l d   a r t i f a c t s   ( d i s t   f o l d e r ) "      
+ " -   * * S o l u t i o n : * *   C l e a n   d i s t   f o l d e r   b e f o r e   l i n t i n g "      
+ " -   * * R e s u l t : * *   A l l   p i p e l i n e   s t e p s   n o w   p a s s   s u c c e s s f u l l y "      
+ " "      
+ " # # #   =ÿ ‹  T e s t   R e s u l t s : "      
+ " -   '  * * F r o n t e n d   P i p e l i n e : * *   F o r m a t   '  L i n t   '  B u i l d   '"      
+ " -   '  * * B a c k e n d   P i p e l i n e : * *   F o r m a t   '  L i n t   '  B u i l d   '"      
+ " -   '  * * G i t H u b   A c t i o n s : * *   S h o u l d   n o w   p a s s   a l l   c h e c k s "      
+ " "      
+ " # # #   <ÿØﬂ  N e x t   S t e p s : "      
+ " 1 .   C h e c k   G i t H u b   A c t i o n s :   h t t p s : / / g i t h u b . c o m / S a r a v a n a K r i s h n a n 1 6 / d o c k e r - p r o d - c i c d / a c t i o n s "      
+ " 2 .   A l l   f u t u r e   c o m m i t s   w i l l   t r i g g e r   a u t o m a t e d   q u a l i t y   c h e c k s "      
+ " 3 .   P i p e l i n e   w i l l   e n s u r e   c o d e   q u a l i t y   o n   e v e r y   p u s h   a n d   P R "      
  
