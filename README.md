@@ -322,3 +322,5 @@ MIT License - see LICENSE file for details
 
 **Tech Stack**: React 18, Vite, Framer Motion, Tailwind CSS, Node.js, Express, Docker, Monaco Editor
 **Repository**: https://github.com/SaravanaKrishnan16/Docker-Judge.git
+" #   P i p e l i n e   s u c c e s s f u l l y   d e p l o y e d   t o   G i t H u b ! "      
+ 
